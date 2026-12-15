@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+capture/
+maildump-article.html
+md_*.json
+selftest_tmp_*/
+.DS_Store
